@@ -1,0 +1,20 @@
+.sales{
+    width: 100vw;
+    height: max-content;
+    display: grid;
+    grid-template-columns: 40vw 40vw ;
+    row-gap: 10vh;
+    column-gap: 70px;
+}
+
+.t-shirts{
+    background-color: rgba(255, 217, 0, 0.159);
+    width: 40vw;
+    padding: 2vw;
+    border-radius: 20px;
+}
+.t-shirts img{
+    width: 100%;
+
+}
+
